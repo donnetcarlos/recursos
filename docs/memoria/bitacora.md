@@ -40,3 +40,6 @@
 ## 2026-11-21 — Cierre del día
 - Se subieron y se quitaron del repo videos temporales de portada (`p/2026-11-10_g06-t07-…mp4` y `g06-t08-…mp4`) para que Instagram los pudiera leer al publicar. Quedaron borrados (neto: sin cambios en el sitio).
 - Estado: árbol limpio, main al día con origin.
+
+## 2026-11-27
+- Se subió y se quitó un video temporal (`p/2026-11-24_trial-t1-*.mp4`, ~5 MB) usado para publicar portadas; el repo quedó sin ese archivo (commits 08b589e y dd68e48). Sin otros cambios.
