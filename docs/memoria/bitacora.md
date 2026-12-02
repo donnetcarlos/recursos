@@ -47,3 +47,6 @@
 ## 2026-11-30
 - Se subieron y quitaron los videos temporales de portada `p/2026-11-26_trial-t6-*.mp4` y `p/2026-11-27_trial-t7-*.mp4` (~5 MB c/u) para publicar en Instagram (commits a636f01/1896804 y 33d7e69/c36e0d0). Neto: sin cambios en el sitio.
 - Nota: el repo es PUBLICO (es el sitio GitHub Pages de recursos); el cierre no pushea por la regla de repos privados.
+
+## 2026-12-01
+- Se subió y se quitó un video temporal (`p/2026-11-27_trial-t8-*.mp4`, ~4,9 MB) que el Editor usó como portada temporal para publicar. Neto: sin cambios en el sitio; el video queda solo en el historial de git.
